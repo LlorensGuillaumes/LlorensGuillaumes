@@ -1,7 +1,7 @@
 <h1 align="center">Hola, soy Joan 👋</h1>
 
 <p align="center">
-  <b>Desarrollador Full Stack</b> · React · Node.js · TypeScript<br>
+  <b>Desarrollador Full Stack & Mobile </b> ·IA Apllicada · React · Node.js · TypeScript<br>
   📍 Vilafranca del Penedès · Barcelona
 </p>
 
@@ -35,6 +35,8 @@ Busco un puesto donde aplicar y consolidar esa experiencia en stack moderno.
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
+| **[Traductor Simultáneo Local](https://github.com/LlorensGuillaumes/TraductorSimultaneoLocal)** | Traductor simultáneo bidireccional de voz (ES ↔ EN) en tiempo real ejecutado 100 % en local con enrutamiento de audio virtual para videollamadas | Python, Faster-Whisper, Argos Translate, Piper TTS |
+
 | **[Patrimonio Europeo — frontend](https://github.com/LlorensGuillaumes/MonumentosWeb)** | SPA con ~258.000 monumentos catalogados de 4 países, mapa interactivo, 8 idiomas, PWA | React 19, Vite, Leaflet, react-i18next |
 | **[Patrimonio Europeo — backend](https://github.com/LlorensGuillaumes/MonumentosBack)** | API REST + ETL desde fuentes opendata heterogéneas (Wikidata, IAPH, SIPCA, ministerios) | Express, PostgreSQL (Neon), Drizzle ORM, SPARQL |
 | **[Agenda_Geoloc](https://github.com/LlorensGuillaumes/Agenda_Geoloc)** | App móvil de agenda con geofencing y sistema de amigos privacy-by-design | React Native, Expo, Better-Auth, Drizzle, Turso |
